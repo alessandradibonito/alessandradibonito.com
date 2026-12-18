@@ -1,7 +1,3 @@
-/* ==============================
-   THEME TOGGLE
-============================== */
-
 const themeToggle = document.getElementById("theme-toggle");
 const root = document.documentElement;
 
@@ -31,10 +27,6 @@ themeToggle.addEventListener("click", () => {
 
   setTheme(newTheme);
 });
-
-/* ==============================
-   TYPING ANIMATION
-============================== */
 
 const typingText = document.querySelector(".typing-text");
 
@@ -73,10 +65,6 @@ function typeEffect() {
 }
 
 typeEffect();
-
-/* ==============================
-   ACTIVE NAVIGATION LINK
-============================== */
 
 const sections = document.querySelectorAll("main section");
 const navLinks = document.querySelectorAll(".nav-links a");
